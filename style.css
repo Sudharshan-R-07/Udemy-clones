@@ -52,6 +52,15 @@ body {
   gap: 20px;
   align-items: center;
 }
+.navbar__s4{
+  display: none;
+}
+@media screen and (max-width:600px) {
+  .navbar__s4{
+    display: block;
+  }
+  
+}
 
 .mylearning {
   position: relative;
@@ -91,7 +100,8 @@ body {
   border: #a435f0 solid 1px;
   cursor: pointer;
 }
-.container p:hover{
+
+.container p:hover {
   background-color: transparent;
   border: #a435f0 solid 1px;
   transition: 2s;
@@ -146,7 +156,9 @@ body {
 }
 
 .course-card {
-  width: 250px;
+  flex-grow: 1;
+  flex-basis: 20%;
+  margin: 5px;
 
 }
 
@@ -223,4 +235,24 @@ body {
 .navbar {
   position: sticky;
   top: 0;
+}
+
+@media screen and (max-width:800px) {
+  body {
+    font-size: 10px;
+  }
+}
+
+@media screen and (max-width:500px) {
+
+
+  .course-card {
+    flex-basis: 40%;
+  }
+  .container{
+    display: none;
+  }
+  .navbar__s2,.navbar__s3{
+    display: none;
+  }
 }
